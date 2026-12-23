@@ -1,22 +1,22 @@
-# Lutra23
+# 🦦 嗨，我是 lutra
 
-I build tools for coding agents and work on computational chemistry. One question guides my work on large codebases: **How much of a change can an agent describe once and let the tools carry out and verify?**
+学物理化学的。原本想让 AI 帮我写点工具，写着写着，开始给 AI 写工具了。
 
-## ProjectForge in [VCPChat](https://github.com/lioensky/VCPChat)
+最近总在琢磨两件事。
 
-The repository owner designed the original ProjectForge architecture. I worked on the Rust migration and the evolution of the query and editing tools from V4 to V5. All five pull requests below were merged upstream.
+**⌬　苯环要是被拉扁了，还剩几分芳香性？**  
+给我一圈键长，让 [π-HOMA Calculator](https://github.com/Lutra23/pi-HOMA-Calculator) 算算看。
 
-| Area | My contributions | Pull requests |
-| --- | --- | --- |
-| Rust service | Completed the service migration, then consolidated work in a long-running Rust daemon with persistent trigram and symbol indexes. | [#323](https://github.com/lioensky/VCPChat/pull/323) · [#452](https://github.com/lioensky/VCPChat/pull/452) |
-| Programmable queries and V4 | Added native Query and Bash commands, then expanded the toolset with reference lookup and atomic edits across files. | [#355](https://github.com/lioensky/VCPChat/pull/355) · [#428](https://github.com/lioensky/VCPChat/pull/428) |
-| V5 | Extended Query to work with code structure, exposed why callers matched a query, and added support for multi-repository queries and staged edits. | [#524](https://github.com/lioensky/VCPChat/pull/524) |
+**⌨️　改一个函数，Agent 非得把半个仓库读一遍吗？**  
+我在 [ProjectForge](https://github.com/lioensky/VCPChat/tree/main/VCPDistributedServer/Plugin/ProjectForge) 里折腾代码检索和跨文件编辑，想让它少翻几页，早点下班。
 
-## Projects I maintain
+<details>
+<summary>🥚 点这里看我的编程水平是怎么突飞猛进的</summary>
 
-- [dsh-plugins](https://github.com/Lutra23/dsh-plugins) — DeepSeek Harness plugins for code search, editing and session management. The collection includes original work and adaptations, with licensing details in the repository.
-- [dsh-forge-context](https://github.com/Lutra23/dsh-forge-context) — Reversible context compression and a project ledger for long-running coding sessions.
+从 GPT-4 开始，我每换一个模型，编程水平就上一个台阶。
 
-## Computational chemistry
+模型一直在换，唯一没换的就是我。
 
-I also explore how molecular structure relates to bond order and aromaticity in [π-bond order prediction](https://github.com/Lutra23/pi-bond-order-prediction) and [π-HOMA Calculator](https://github.com/Lutra23/pi-HOMA-Calculator).
+**看来我早就是天才程序员了。**
+
+</details>
